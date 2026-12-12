@@ -12,3 +12,4 @@ scikit-learn
 tiktoken
 pandas
 numpy
+gradio
