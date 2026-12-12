@@ -153,7 +153,7 @@ No documents are included. Download your own PDFs (for example a free book from 
 
 **🔗 التجربة المباشرة:** https://huggingface.co/spaces/MohamedBelal-AI/english_study_rag_assistant
 
-![صورة من التطبيق](docs/screenshot.png)
+![صورة من التطبيق](docs_screenshot.png)
 
 > التجربة تعمل بمفتاح Gemini مجاني، لذلك يتقاسم الزوار حصة يومية صغيرة (نحو 18 سؤالًا في اليوم). من فضلك لا ترفع ملفات حساسة.
 
