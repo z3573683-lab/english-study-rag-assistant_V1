@@ -8,7 +8,7 @@ Ask questions about your English PDF files and get answers **grounded in the doc
 
 **🔗 Live demo:** https://huggingface.co/spaces/MohamedBelal-AI/english_study_rag_assistant
 
-![Screenshot of the app](docs/screenshot.png)
+![Screenshot of the app](docs_screenshot.png)
 
 > The demo runs on a free Gemini key, so it shares a small daily quota (about 18 questions per day for all visitors). Please do not upload sensitive documents.
 
