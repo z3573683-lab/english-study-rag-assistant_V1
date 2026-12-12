@@ -1,0 +1,14 @@
+langchain
+langchain-classic
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+lark
+scikit-learn
+tiktoken
+pandas
+numpy
