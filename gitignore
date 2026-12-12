@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+outputs/
+chroma_db/
+quota_state.json
+data/*.pdf
+.env
